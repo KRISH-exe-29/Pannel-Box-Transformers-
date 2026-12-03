@@ -1,6 +1,6 @@
 # RTCC Panel & Marshaling Box Tracking System
 
-Indo Tech Transformers uses this to track every RTCC panel and marshaling box through inspection, testing and clearance. Departments get an automatic follow-up email when pending points sit open.
+A power transformer plant uses this to track every RTCC panel and marshaling box through inspection, testing and clearance. Departments get an automatic follow-up email when pending points sit open.
 
 - Record the date each panel or box clears each inspection stage.
 - List pending points at receiving and see which are still open.
