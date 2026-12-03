@@ -1,7 +1,7 @@
 {
   "name": "rtcc-tracking-system",
   "version": "1.0.0",
-  "description": "RTCC Panel & Marshaling Box Tracking System - Indo Tech Transformers Industries",
+  "description": "RTCC Panel & Marshaling Box Tracking System for a power transformer plant",
   "private": true,
   "scripts": {
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
